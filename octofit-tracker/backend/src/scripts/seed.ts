@@ -16,6 +16,7 @@ async function upsertDemoUser(name: string, email: string, teamId: InstanceType<
   return user;
 }
 
+
 export async function seed() {
   await connectDatabase();
   try {
